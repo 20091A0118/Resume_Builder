@@ -1,0 +1,913 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+header{
+  top: 0;
+  position: sticky;
+}
+.nav1{
+  padding: 16px 30px;
+  margin-left: 1000px;
+}
+nav a{
+  text-decoration: none;
+  margin-right: 15px;
+  color: red;
+}
+nav a.active{
+  font-size: 25px;
+  color: blue;
+}
+
+.we{
+  color: yellow;
+  font-size: 30px;
+  margin-top: 250px;
+  position: absolute;
+}
+.ws{
+  text-align: center;
+  color: red;
+  font-size: 50px;
+  margin-top: 250px;
+ 
+}
+.red{
+  background-image: url('./component/img3.jpg');
+}
+.we1{
+  color: white;
+  font-size: 30px;
+  margin-top: 250px;
+  position: absolute;
+  margin-left: 500px;
+}
+.er{
+  font-size: 30px;
+  color: aqua;
+}
+.zx{
+  color: yellow;
+  font-size: 20px;
+  margin-left: 70px;
+  background-color: blue;
+}
+.zx1{
+  color: yellow;
+  font-size: 30px;
+}
+.bg3{
+  width: 100%;
+
+}
+.we2{
+  position: absolute;
+}
+.bg4{
+  width: 100%;
+}
+/* .we2{
+  color: yellow;
+  position: absolute;
+  top: 0;
+  margin-top: 400px;
+  margin-left: 600px;
+  font-size: 30px;
+}
+.mn{
+  color: crimson;
+  position: absolute;
+  margin-top: 50px;
+  margin-left: 80px;
+  font-size: 50px;
+}
+.mn1{
+  color: aqua;
+  position: absolute;
+  margin-top: 140px;
+  margin-left: 100px;
+  font-size: 40px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}  */
+.login-form{
+  background-color: greenyellow;
+
+}
+.login-form{
+width: 300px;
+margin:0 auto;
+border: 3px solid black;
+
+background-color: greenyellow;
+padding: 10px;
+padding-right: 25px;
+margin-top: 20px;
+} 
+
+
+.login-form label{
+display: block;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+font-size: 16px;
+font-weight: bold;
+margin-bottom: 5px;
+text-align: center;
+}
+.login-form input{
+width:100%;
+border: 2px solid black;
+border-radius: 5px;
+padding: 5px;
+}
+.login-form button{
+margin-left: 10px;
+margin-top: 0px;
+background-color: red;
+color: white;
+border-radius: 5px;
+}
+.login-form button :hover{
+background-color: white;
+color: black;
+}
+.login-form h4{
+text-align: center;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+color: rgb(211, 25, 25);
+font-size: 16px;
+}
+.login-form a{
+margin-left: 10px;
+border-radius: 5px;
+margin-top: 20px;
+background-color: black;
+color: white;
+padding: 5px;
+text-decoration: none;
+}
+.login-form a:hover{
+background-color: white;
+color: black;
+}
+
+
+
+.signup-form{
+width: 300px;
+margin:0 auto;
+border: 3px solid black;
+background-color: greenyellow;
+padding: 10px;
+padding-right: 25px;
+margin-top: 20px;
+}
+.signup-form label{
+display: block;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+font-size: 16px;
+font-weight: bold;
+margin-bottom: 5px;
+text-align: center;
+}
+.signup-form input{
+width:100%;
+border: 2px solid black;
+border-radius: 5px;
+padding: 5px;
+}
+.signup-form button{
+margin-left: 125px;
+margin-top: 20px;
+background-color: black;
+color: white;
+}
+.signup-form button :hover{
+background-color: white;
+color: black;
+}
+.signup-form h4{
+text-align: center;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+color: black;
+font-size: 16px;
+}
+.signup-form p{
+color: red;
+font-size: 12px;
+text-align: center;
+}
+
+.temp{
+  text-align:auto;
+  width: 99%;
+  border: 3px solid black;
+}
+.temp label{
+  color: rgb(5, 89, 158);
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+}
+.line{
+  color: black;
+}
+.temp input{
+  border: none;
+  width: 500px;
+}
+.temp textarea{
+  border: none;
+  width: 500px;
+} 
+.temp-name{
+  text-align: center;
+}
+.mnh{
+  text-align: center;
+}
+.hel{
+  font-size: 50px;
+  margin-left: 100px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: bold;
+  color: red;
+}
+.rey{
+  text-align: left;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 30px;
+  color: white;
+  margin-left: 70px;
+  margin-right: 70px;
+}
+.you{
+  font-size: 60px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: yellow;
+}
+
+.bg12{
+    width: 100%;
+    
+}
+.ter{
+  background-image: url('./component/img3.jpg');
+  width: 100%;
+  height: 800px;
+  background-repeat: repeat;
+}
+.qwe{
+  color: red;
+
+}
+.fgh{
+  color: white;
+  font-size: 20px;
+  margin-left: 1000px;
+}
+.modi{
+  font-size: 40px;
+  color: yellow;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.loki{
+  background-image: url('./component/img2.jpg');
+}
+.jagan{
+  color: white;
+  font-size: 20px;
+  margin-left: 70px;
+  margin-right: 70px;
+}
+.tye{
+  color: red;
+}
+.fake{
+  border: 2px solid black;
+  width: 500px;
+}
+.fake h1{
+  text-align: center;
+}
+.fake label{
+  color: rgb(5, 89, 158);
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 25px;
+  font-weight: bold;
+  margin-left: 20px;
+}
+
+.fake input{
+  border: 2px solid black;
+  width: 200px;
+ 
+  color: black;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  height: auto;
+}
+
+.fake textarea{
+ border: 2px solid black;
+  width: 200px;
+  color: black;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+} 
+
+ 
+
+.res{
+  text-align: center;
+}
+.both{
+  display: flex;
+ width: 100%;
+  column-gap: 30px;
+ /* width: fit-content; */
+}
+.real{
+  border: 2px solid rgba(0, 0, 0,0.5);
+  width: 800px;
+  height: 1000px;
+}
+.real h4{
+  color: rgb(6, 69, 121);
+}
+
+.tname{
+  text-align: center;
+  color: rgb(6, 69, 121);
+}
+.bio{
+  color: rgb(6, 69, 121);
+  display: flex;
+  font-size: 15px;
+  font-weight: bold;
+  column-gap: 10px;
+  text-align: center;
+  margin-left: 170px;
+  
+}
+.edu{
+  color: rgb(6, 69, 121);
+  margin-left: 20px;
+}
+.edu h3{
+  color:rgb(6, 69, 121);
+}
+.edu h4{
+  font-size: 20px;
+  color: black;
+  font-weight: bold;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.edu h5{
+  color: black;
+  font-size: 15px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.skill{
+  margin-left: 20px;
+}
+.project{
+  margin-left: 20px;
+}
+.certificate{
+  margin-left: 20px;
+}
+.declare{
+  margin-left: 20px;
+}
+.matter{
+  font-size: 17px;
+  font-weight: lighter;
+  color: black;
+}
+.download{
+  bottom: 100px;
+  width: 200px;
+  margin-left: 800px;
+  height: 50px;
+  color: white;
+  background-color: blue;
+  border: none;
+  border-radius: 50px;
+}
+
+/* styles.css */
+
+.Temp1 body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+.Temp1-container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+}
+
+.Temp1 header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.Temp1 header h1 {
+  color: #333;
+  font-size: 36px;
+}
+
+.Temp1 header p {
+  color: #666;
+  font-size: 18px;
+}
+
+.Temp1 section h2 {
+  color: #333;
+  font-size: 24px;
+  margin-top: 20px;
+}
+
+.Temp1 section p {
+  margin: 10px 0;
+  color: #666;
+}
+
+.education-item, .experience-item {
+  margin-bottom: 20px;
+}
+
+.education-item h3, .experience-item h3 {
+  color: #333;
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+
+.temp1{
+  border: 2px solid rgba(0, 0, 0,0.5);
+  width: 800px;
+  height: 1000px;
+  padding-left: 20px;
+}
+.Temp1 h1,h2,h3{
+  margin-left: 20px;
+}
+.Temp1-p{
+  margin-left: 20px;
+}
+.temp2{
+  border: 2px solid rgba(0, 0, 0,0.5);
+  width: 800px;
+  height: 1000px;
+  padding-left: 20px;
+}
+
+/* styles.css */
+
+.Temp2 body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+.skills{
+  width: 100%;
+}
+.projects{
+  width: 100%;
+}
+.experience{
+  width: 100%;
+}
+
+.Temp2-container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+}
+
+.Temp2-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.Temp2 header h1 {
+  color: #333;
+  font-size: 36px;
+}
+
+.Temp2 header p {
+  color: #666;
+  font-size: 18px;
+}
+
+.Temp2 section h2 {
+  color: #333;
+  font-size: 24px;
+  margin-top: 20px;
+}
+
+.Temp2 section p {
+  margin: 10px 0;
+  color: #666;
+}
+
+.Temp2-education-item, p.Temp2-roject-item {
+  margin-bottom: 20px;
+}
+
+.Temp2-education-item h3, .Temp2-project-item h3 {
+  color: #333;
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+.Temp2 ul {
+  list-style-type: disc;
+  margin-left: 20px;
+  color: #666;
+}
+
+.Temp2 ul li {
+  margin: 5px 0;
+}
+
+
+/* styles.css */
+
+.Temp3 body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+.Temp3-container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+}
+
+.Temp3 header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.Temp3 header h1 {
+  color: #009688;
+  font-size: 36px;
+}
+
+.Temp3 header p {
+  color: #333;
+  font-size: 18px;
+}
+
+.Temp3 section h2 {
+  color: #009688;
+  font-size: 24px;
+  margin-top: 20px;
+}
+
+.Temp3 section p {
+  margin: 10px 0;
+  color: #666;
+}
+
+.Temp3-education-item, .Temp3-project-item {
+  margin-bottom: 20px;
+}
+.education{
+  width: 100%;
+}
+.contact{
+  width: 100%;
+}
+
+.Temp3-education-item h3, .Temp3-project-item h3 {
+  color: #009688;
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+.Temp3 ul {
+  list-style-type: disc;
+  margin-left: 20px;
+  color: #666;
+}
+
+.Temp3 ul li {
+  margin: 5px 0;
+}
+
+.Temp3-contact {
+  background-color: #009688;
+  color: #fff;
+  padding: 10px;
+  border-radius: 5px;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.skillss {
+  background-color: #ffc107;
+  color: #333;
+  padding: 10px;
+  border-radius: 5px;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.projectss {
+  background-color: #ff5722;
+  color: #fff;
+  padding: 10px;
+  border-radius: 5px;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.projectss .projects-item {
+  background-color: #ff7043;
+  padding: 10px;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+.temp3{
+  border: 2px solid rgba(0, 0, 0,0.5);
+  border-radius: 20px;
+  width: 800px;
+  height: 1000px;
+  padding-left: 20px;
+  display: flex;
+}
+
+/* styles.css */
+
+.Temp4 body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f8f8f8;
+  margin: 0;
+  padding: 0;
+}
+
+.container4 {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+  width: 100%;
+}
+
+.Temp4 header {
+  text-align: center;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.name4 {
+  color: #333;
+  font-size: 36px;
+  margin-bottom: 5px;
+  width: 100%;
+}
+
+.job-title4 {
+  color: #666;
+  font-size: 18px;
+}
+
+.Temp4 section h2 {
+  color: #333;
+  font-size: 24px;
+  margin-top: 20px;
+}
+
+.contact4 p, .about4-text, .skill4, .job-title4, .company4, .date4, .responsibility4 {
+  margin: 10px 0;
+  color: #333;
+}
+
+.email4, .phone4, .address4 {
+  color: #007bff;
+  
+}
+
+.skills4 ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.skills4 li {
+  /* display: inline-block; */
+  background-color: #007bff;
+  color: #fff;
+  padding: 5px 10px;
+  margin: 5px;
+  border-radius: 5px;
+  width: 100%;
+  margin-right: 10px;
+  padding-right: 0px;
+}
+
+.experience4-item4 {
+  margin-bottom: 20px;
+}
+
+.responsibilities4 {
+  list-style-type: disc;
+  margin-left: 20px;
+  width: 100%;
+}
+.experience4{
+  width: 100%;
+}
+.skills4{
+  width: 100%;
+}
+.container4{
+  width: 100%;
+}
+.about4{
+  width: 100%;
+}
+.Temp4{
+ width: 700px;
+}
+.about{
+  /* text-align: center; */
+  font-family: 'Times New Roman', Times, serif;
+  background: linear-gradient(to left bottom,paleturquoise,lightpink,paleturquoise); 
+  margin-top:-40px;
+  height:200px;
+  padding-top: 70px;
+}
+.heading{
+  text-align: center;
+}
+.i11{
+  width:1500px;
+  height:800px;
+  /* background-image: url(stu.png); */
+  background-repeat: no-repeat;
+  /* margin-left: 430px; */
+  background-size: cover;
+  
+}
+.i22{
+  margin-top: -22px;
+  font-size: 20px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  border: 2px solid beige;
+  border-radius: 4px;
+  /* background-color:beige; */
+  background: linear-gradient(to left bottom,paleturquoise,lightpink,paleturquoise); 
+  
+}
+h2{
+  color: paleturquoise;
+  background-color: black;
+      font-size: 40px;
+}
+
+.welcome{
+  text-align: center;
+}
+
+.mission{
+  text-align: center;
+  font-size: 20px;
+  font-family: cursive;
+}
+/* .bgc{
+  background: linear-gradient(to left bottom,paleturquoise,lightpink,paleturquoise); 
+  margin-top: -90px;
+} */
+
+.endtag{
+  text-align: center;
+  font-size: 20px;
+  font-family: cursive;
+}
+
+
+
+
+
+
+
+.boxes{
+  /* margin-top: 500px; */
+  display: flex;
+  column-gap: 30px;
+  margin-left: 80px;
+  margin-bottom: 20px;
+  
+  
+}
+.boxes1{
+  /* margin-top: 500px; */
+  display: flex;
+  column-gap: 30px;
+  margin-left: 280px;
+  margin-bottom: 20px;
+  
+}
+.box1{
+  width: 380px;
+  height: 220px;
+  background-color: beige;
+  border-radius: 20px;
+  box-shadow: 0 0 6px 0 black;
+  margin-top: 90px;
+
+}
+.box4{
+  width: 380px;
+  height: 220px;
+  background-color: beige;
+  border-radius: 20px;
+  box-shadow: 0 0 6px 0 black;
+  margin-top: 90px;
+}
+
+.chandu{
+  width: 110px;
+  height:110px;
+  border-radius: 50%;
+  /* background-image: url(mine.jpeg); */
+  /* margin-top: 700px; */
+  position: absolute;
+  margin-top: 60px;
+  margin-left:110px
+}
+.aashri{
+  width: 110px;
+  height:110px;
+  border-radius: 50%;
+  /* background-image: url(aashri.jpeg); */
+  /* margin-top: 700px; */
+  position: absolute;
+  margin-top: 60px;
+  margin-left:520px;
+}
+
+.bro{
+  width: 110px;
+  height:110px;
+  border-radius: 50%;
+  /* background-image: url(bro2.jpeg); */
+  /* margin-top: 700px; */
+  position: absolute;
+  margin-top: 60px;
+  margin-left:930px
+}
+.nani{
+  width: 110px;
+  height:110px;
+  border-radius: 50%;
+  /* background-image: url(nani2.jpg); */
+  /* margin-top: 700px; */
+  position: absolute;
+  margin-top: 60px;
+  margin-left:320px
+}
+.prathap{
+  width: 110px;
+  height:110px;
+  border-radius: 50%;
+ 
+  /* margin-top: 700px; */
+  position: absolute;
+  margin-top: 60px;
+  margin-left:730px
+}
+.text1{
+  text-align: center;
+  font-family: cursive;
+  font-weight: bold;
+}

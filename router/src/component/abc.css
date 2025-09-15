@@ -1,0 +1,232 @@
+@keyframes slideleft{
+    from{
+        transform: translate(-300px);
+    }
+    to{
+        transform: translate(0px);
+    }
+}
+.bg{
+    width: 100%;
+    background-repeat: repeat;
+}
+.a{
+    color: red;
+    font-size: 50px;
+    align-items: center;
+    position: absolute;
+    left: 500px;
+    animation-name: slideleft;
+    animation-duration: 1s;
+    animation-timing-function: ease-in;
+    animation-iteration-count: 1;
+}
+.b{
+    color: yellowgreen;
+    font-size: 50px;
+    align-items: center;
+    position: absolute;
+    left: 500px;
+    margin-top: 120px;
+    animation-name: slideleft;
+    animation-duration: 1s;
+    animation-timing-function: ease-in;
+    animation-iteration-count: 1;
+}
+.c{
+    font-size: 50px;
+    align-items: center;
+    position: absolute;
+    left: 350px;
+    margin-top: 400px;
+    color: white;
+}
+.d{
+    color: yellow;
+}
+.e{
+    position: absolute;
+    font-size: 50px;
+    left: 550px;
+    margin-top: 650px;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    transition: transform .4s;
+    background-color: darkblue;
+}
+.f{
+    position: absolute;
+    font-size: 30px;
+    left: 260px;
+    margin-top: 550px;
+    border-radius: 10px;
+    color: white;
+}
+.pp{
+    font-size: 40px;
+    padding: 10px;
+    position: absolute;
+}
+.des{
+    font-size: 50px;
+    font-style: italic;
+    position: absolute;
+    color: white;
+    left: 300px;
+}
+.container{
+    
+    display: flex;
+    flex-wrap: wrap;
+    grid-template-columns: 1fr,1fr;
+    column-gap: 20px;
+    /* justify-content:space-between;
+    column-gap: 100px; */
+
+
+}
+.img3{
+    width: 300px;
+    display:inline-block;
+    padding-left: 150px;
+    position: absolute;
+}
+/* .img3{
+    display:inline-block;
+    width: 250px;
+    padding-left: -300px;
+    position: absolute;
+} */
+.img4{
+    display: grid;
+    width: 250px;
+    height: 260px;
+    padding-top: 70px;
+    padding-left: 150px;
+    margin-left: 50px;
+    margin-top: -50px;
+}
+
+.flex-box{
+    border: black solid 2px;
+    padding-bottom: 200px;
+
+}
+.item1{
+    margin-left: 50px;
+    height: 400px;
+    width: 40%;
+    border-radius: 20px;
+    box-shadow: 15px 15px 15px rgba(0,0,0,0.15);
+}
+.item2{
+    margin: 0px;
+    height: 400px;
+    width: 40%;
+    border-radius: 20px;
+    box-shadow: 15px 15px 15px rgba(0,0,0,0.15);
+    margin-left: 750px;
+    margin-top: -601px;
+}
+.lgg{
+    position: absolute;
+    width: 10%;
+    margin-top: 50px;
+    margin-left: 20px;
+}
+.but2{
+    font-size: 20px;
+    height: 30px;
+    border-radius: 10px;
+    display: inline;
+    margin-left: 200px;
+    background-color: darkblue;
+    color: white;
+}
+.but3{
+    font-size: 20px;
+    height: 30px;
+    border-radius: 10px;
+    
+    margin-left: 200px;
+    display: inline;
+    background-color: darkblue;
+    color: white;
+    
+}
+.para{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 18px;
+    text-align: center;
+}
+.para1{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    font-size: 18px;
+    margin-top: 300px;
+    text-align: center;
+}
+.g{
+    position: absolute;
+    margin-left: 100px;
+    font-size: 80px;
+    color: chocolate;
+    margin-top: 200px;
+}
+.but4{
+    position: absolute;
+    margin-top: 650px;
+    font-size: 40px;
+    border-radius: 10px;
+    margin-left: -500px;
+    background-color: darkblue;
+    color: white;
+}
+.h{
+    position: absolute;
+    margin-left: 100px;
+    font-size: 30px;
+    color: black;
+    margin-top: 530px;
+}
+.slider{
+    height: 250px;
+    display: grid;
+    position: relative;
+    width: 90%;
+    place-items: center;
+}
+.slide-track{
+    display: flex;
+    width: calc(250px * 18);
+    animation: scroll 40s linear infinite;
+}
+.slide{
+    height: 200px;
+    width: 250px;
+    display: flex;
+    align-items: center;
+    padding: 25px;
+    perspective: 100px;
+}
+.asd:hover {
+    transform: translateZ(20px);
+}
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(calc(-250px * 9));
+    }
+}
+.hd1{
+    text-align: center;
+    font-style: italic;
+    color: crimson;
+}
+.hd2{
+    text-align: center;
+    font-style: italic;
+    color: crimson;
+}
